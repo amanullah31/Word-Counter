@@ -1,0 +1,14 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: antiquewhite;
+    flex-direction: column;
+    text-align: center;
+}
+textarea{
+    width: 250px;
+    height: 100px;
+}
